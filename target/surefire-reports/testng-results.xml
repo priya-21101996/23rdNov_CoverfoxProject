@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Reading url  from properties file]]>
+    </line>
+    <line>
+      <![CDATA[Lauching Browser]]>
+    </line>
+    <line>
+      <![CDATA[clicking on gender]]>
+    </line>
+    <line>
+      <![CDATA[click on next Button ]]>
+    </line>
+    <line>
+      <![CDATA[reading Data From Excel]]>
+    </line>
+    <line>
+      <![CDATA[handling age dropdown]]>
+    </line>
+    <line>
+      <![CDATA[clicking on next button]]>
+    </line>
+    <line>
+      <![CDATA[reading Data From Excel]]>
+    </line>
+    <line>
+      <![CDATA[Entering Pin Number]]>
+    </line>
+    <line>
+      <![CDATA[reading Data From Excel]]>
+    </line>
+    <line>
+      <![CDATA[Entering Mobile Number]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on Continue Button ]]>
+    </line>
+    <line>
+      <![CDATA[geting plan number from Text]]>
+    </line>
+    <line>
+      <![CDATA[geting plan number from  cards]]>
+    </line>
+    <line>
+      <![CDATA[Plan Number Are Matching Tc is passesd]]>
+    </line>
+    <line>
+      <![CDATA[Taking ScreenshotC:\Users\Shree\eclipse-workspace\Coverfox_usingMavenProject\screenshotScreenshotCoverfox.png]]>
+    </line>
+    <line>
+      <![CDATA[Test casevalidateCoverFoxPlans  is success]]>
+    </line>
+    <line>
+      <![CDATA[Closing  Browser]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-16T14:13:03 IST" name="Suite" finished-at="2025-08-16T14:13:21 IST" duration-ms="18387">
+    <groups>
+    </groups>
+    <test started-at="2025-08-16T14:13:03 IST" name="TestClass" finished-at="2025-08-16T14:13:21 IST" duration-ms="18387">
+      <class name="com.coverfox_Test.Coverfox_Using_testng">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.coverfox_Test.Coverfox_Using_testng@10e31a9a]" started-at="2025-08-16T14:13:03 IST" name="launchBrowser" finished-at="2025-08-16T14:13:10 IST" duration-ms="7516" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Reading url  from properties file]]>
+            </line>
+            <line>
+              <![CDATA[Lauching Browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="coverfoxPrecondition()[pri:0, instance:com.coverfox_Test.Coverfox_Using_testng@10e31a9a]" started-at="2025-08-16T14:13:10 IST" name="coverfoxPrecondition" finished-at="2025-08-16T14:13:20 IST" duration-ms="10004" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[clicking on gender]]>
+            </line>
+            <line>
+              <![CDATA[click on next Button ]]>
+            </line>
+            <line>
+              <![CDATA[reading Data From Excel]]>
+            </line>
+            <line>
+              <![CDATA[handling age dropdown]]>
+            </line>
+            <line>
+              <![CDATA[clicking on next button]]>
+            </line>
+            <line>
+              <![CDATA[reading Data From Excel]]>
+            </line>
+            <line>
+              <![CDATA[Entering Pin Number]]>
+            </line>
+            <line>
+              <![CDATA[reading Data From Excel]]>
+            </line>
+            <line>
+              <![CDATA[Entering Mobile Number]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on Continue Button ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- coverfoxPrecondition -->
+        <test-method signature="validateCoverFoxPlans()[pri:0, instance:com.coverfox_Test.Coverfox_Using_testng@10e31a9a]" started-at="2025-08-16T14:13:20 IST" name="validateCoverFoxPlans" finished-at="2025-08-16T14:13:21 IST" duration-ms="489" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[geting plan number from Text]]>
+            </line>
+            <line>
+              <![CDATA[geting plan number from  cards]]>
+            </line>
+            <line>
+              <![CDATA[Plan Number Are Matching Tc is passesd]]>
+            </line>
+            <line>
+              <![CDATA[Taking ScreenshotC:\Users\Shree\eclipse-workspace\Coverfox_usingMavenProject\screenshotScreenshotCoverfox.png]]>
+            </line>
+            <line>
+              <![CDATA[Test casevalidateCoverFoxPlans  is success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validateCoverFoxPlans -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.coverfox_Test.Coverfox_Using_testng@10e31a9a]" started-at="2025-08-16T14:13:21 IST" name="closeBrowser" finished-at="2025-08-16T14:13:21 IST" duration-ms="289" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Closing  Browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.coverfox_Test.Coverfox_Using_testng -->
+    </test> <!-- TestClass -->
+  </suite> <!-- Suite -->
+</testng-results>

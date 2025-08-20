@@ -1,0 +1,24 @@
+2025-08-16 13:43:32,918 [main] INFO 23rdNovLogCoverfox - Hello
+2025-08-16 13:43:51,629 [main] WARN 23rdNovLogCoverfox - opening browser
+2025-08-16 13:43:52,521 [main] INFO 23rdNovLogCoverfox - Clicking on Gender
+2025-08-16 13:43:53,698 [main] INFO 23rdNovLogCoverfox - Clicking on next  button
+2025-08-16 13:43:55,176 [main] INFO 23rdNovLogCoverfox - handling Age dro p down
+2025-08-16 13:43:55,266 [main] INFO 23rdNovLogCoverfox - clicking on member detail next button
+2025-08-16 13:43:55,755 [main] INFO 23rdNovLogCoverfox - Enter pin number
+2025-08-16 13:43:55,930 [main] INFO 23rdNovLogCoverfox - Enter mobile number
+2025-08-16 13:43:56,042 [main] INFO 23rdNovLogCoverfox -  Click on continue Button 
+2025-08-16 13:44:01,062 [main] INFO My_New_log - Welcome to coverfox testing
+2025-08-16 13:44:01,127 [main] INFO My_New_log - Enter mobile number
+2025-08-16 13:44:01,321 [main] INFO My_New_log - Closing Browser
+2025-08-16 14:13:03,317 [main] INFO 23rdNovLogCoverfox - Hello
+2025-08-16 14:13:10,635 [main] WARN 23rdNovLogCoverfox - opening browser
+2025-08-16 14:13:11,482 [main] INFO 23rdNovLogCoverfox - Clicking on Gender
+2025-08-16 14:13:12,275 [main] INFO 23rdNovLogCoverfox - Clicking on next  button
+2025-08-16 14:13:14,422 [main] INFO 23rdNovLogCoverfox - handling Age dro p down
+2025-08-16 14:13:14,542 [main] INFO 23rdNovLogCoverfox - clicking on member detail next button
+2025-08-16 14:13:15,107 [main] INFO 23rdNovLogCoverfox - Enter pin number
+2025-08-16 14:13:15,462 [main] INFO 23rdNovLogCoverfox - Enter mobile number
+2025-08-16 14:13:15,750 [main] INFO 23rdNovLogCoverfox -  Click on continue Button 
+2025-08-16 14:13:20,780 [main] INFO My_New_log - Welcome to coverfox testing
+2025-08-16 14:13:20,979 [main] INFO My_New_log - Validating coverfox plans
+2025-08-16 14:13:21,263 [main] INFO My_New_log - Closing Browser

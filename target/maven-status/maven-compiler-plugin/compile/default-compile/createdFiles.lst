@@ -1,0 +1,9 @@
+com\coverfoxPOM\CoverfoxHealthPlanPage.class
+com\coverfoxPOM\CoverfoxMemberDetailPage.class
+com\coverfox_listener\Listeners.class
+com\coverfoxPOM\CoverfoxResultPage.class
+com\coverfox_Utility\Utility.class
+com\coverfoxBase\Base.class
+com\coverfox_listener\ExtentReporterNG.class
+com\coverfoxPOM\CoverfoxAddressdetailPage.class
+com\coverfoxPOM\CoverfoxHomePage.class
